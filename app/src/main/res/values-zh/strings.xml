@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">TikTokCreeper</string><string name="feed_for_you">为你推荐</string><string name="feed_following">关注</string>
+    <string name="nav_home">首页</string><string name="nav_search">搜索</string><string name="nav_create">发布</string><string name="nav_inbox">消息</string><string name="nav_profile">个人资料</string>
+    <string name="action_like">喜欢</string><string name="action_comment">评论</string><string name="action_follow">关注</string><string name="comments_title">评论</string>
+</resources>
