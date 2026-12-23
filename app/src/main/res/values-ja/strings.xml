@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">TikTokCreeper</string><string name="feed_for_you">おすすめ</string><string name="feed_following">フォロー中</string>
+    <string name="nav_home">ホーム</string><string name="nav_search">検索</string><string name="nav_create">作成</string><string name="nav_inbox">受信箱</string><string name="nav_profile">プロフィール</string>
+    <string name="action_like">いいね</string><string name="action_comment">コメント</string><string name="action_follow">フォロー</string><string name="comments_title">コメント</string>
+</resources>
