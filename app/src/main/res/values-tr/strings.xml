@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">TikTokCreeper</string>
+    <string name="feed_for_you">Sana özel</string>
+    <string name="feed_following">Takip</string>
+    <string name="nav_home">Ana sayfa</string>
+    <string name="nav_search">Ara</string>
+    <string name="nav_create">Oluştur</string>
+    <string name="nav_inbox">Gelen kutusu</string>
+    <string name="nav_profile">Profil</string>
+    <string name="action_like">Beğen</string>
+    <string name="action_comment">Yorumlar</string>
+    <string name="action_follow">Takip et</string>
+    <string name="comments_title">Yorumlar</string>
+</resources>
