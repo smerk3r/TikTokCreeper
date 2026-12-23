@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">TikTokCreeper</string>
+    <string name="feed_for_you">For You</string>
+    <string name="feed_following">Following</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_search">Search</string>
+    <string name="nav_create">Create</string>
+    <string name="nav_inbox">Inbox</string>
+    <string name="nav_profile">Profile</string>
+    <string name="action_like">Like</string>
+    <string name="action_comment">Comments</string>
+    <string name="action_follow">Follow</string>
+    <string name="comments_title">Comments</string>
+</resources>
