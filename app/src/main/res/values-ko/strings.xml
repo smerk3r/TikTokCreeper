@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">TikTokCreeper</string><string name="feed_for_you">추천</string><string name="feed_following">팔로잉</string>
+    <string name="nav_home">홈</string><string name="nav_search">검색</string><string name="nav_create">만들기</string><string name="nav_inbox">받은편지함</string><string name="nav_profile">프로필</string>
+    <string name="action_like">좋아요</string><string name="action_comment">댓글</string><string name="action_follow">팔로우</string><string name="comments_title">댓글</string>
+</resources>
